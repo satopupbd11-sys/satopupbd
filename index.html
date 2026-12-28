@@ -2640,26 +2640,40 @@
       width: 34px;
       height: 34px;
     }
-    .cat-banner img,
+      .cat-banner,
+  .offer-banner,
+  [class*="cat-banner"],
+  .pkg-thumb,
+  .offer-card-img,
+  [class*="thumb"] {
+    width: 72px !important;
+    height: 72px !important;
+    min-width: 72px !important;
+    max-width: 72px !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    flex-shrink: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #1a0d2e !important;
+  }
+
+  .cat-banner img,
   .offer-banner img,
-  [class*="cat-banner"] img {
-    width: 68px !important;
-    height: 68px !important;
-    min-width: 68px !important;
-    max-width: 68px !important;
-    border-radius: 12px !important;
+  [class*="cat-banner"] img,
+  .pkg-thumb-img,
+  [class*="thumb"] img {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
     object-fit: cover !important;
-    object-position: center 20% !important;
-    padding: 0 !important;
+    object-position: center top !important;
+    border-radius: 0 !important;
     display: block !important;
   }
 
-  .pkg-thumb-img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center 20% !important;
-  }
   </style>
   <link rel="icon" type="image/png" sizes="192x192" href="/logo.png?v=3">
   <link rel="apple-touch-icon" sizes="192x192" href="/logo.png?v=3">
